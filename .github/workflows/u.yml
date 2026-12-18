@@ -39,7 +39,7 @@ jobs:
       - name: 3. Install and Start Tailscale
         shell: bash
         env:
-          TAILSCALE_AUTHKEY: ${{ secrets.TAILSCALE_AUTHKEY2 }}
+          TAILSCALE_AUTHKEY: ${{ secrets.TAILSCALE_AUTHKEY }}
         run: |
           set -euo pipefail
 
